@@ -4,11 +4,11 @@ I build trading tools and automation.
 
 ## What I'm building
 
-- **ibank-trading-kit** (private, in active development) — a universal trading toolkit: one core, one adapter per venue. Testnet first: Polyester, Gamatiles, Numen Cash. Regime detection, Monte Carlo risk sizing, reinforcement-learning research.
-- **Quant research** — strategy evaluation, risk modelling (Kelly, CVaR), walk-forward testing.
+- **Trading tools** — a universal trading toolkit, testnet first.
+- **Quant research** — strategy evaluation and risk modelling.
 
 ## Stack
 
-Python · TypeScript / Node.js · EVM (ethers.js, viem) · GitHub Actions
+Python · TypeScript / Node.js · EVM · GitHub Actions
 
 📍 Indonesia
