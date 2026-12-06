@@ -11,10 +11,4 @@ I build trading tools and automation.
 
 Python · TypeScript / Node.js · EVM (ethers.js, viem) · GitHub Actions
 
-## Principles
-
-- Testnet first. No real funds in testing.
-- Evidence over claims: every module is tested before it goes live.
-- Research before building: study the docs, the winners, and the data.
-
 📍 Indonesia
